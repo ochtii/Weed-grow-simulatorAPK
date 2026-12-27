@@ -33,39 +33,46 @@ Aktivkohlefilter wirken nur mit einem Rohrlüfter im selben Raum.
 
 | Ding | Preis | Wofür |
 | --- | --- | --- |
-| Gießkanne | 10 hS | Alles von Hand |
-| Gartenschlauch | 80 hS | Ein Guss versorgt 4 Töpfe |
-| Bewässerungsanlage | 70 hS | Gießt einen Topf von selbst, +5 % Ertrag |
-| Dünger-Dosierer | 90 hS | Düngt an der Anlage, +5 % Ertrag |
-| Pumpe mit Zeitschaltuhr | 2.200 hS | Gießt 16 Töpfe, ab der Werkstatt |
-| Vollautomat mit Sensoren | 30.000 hS | Gießt und düngt 40 Töpfe, +10 % Ertrag, ab der Halle |
+| Gießkanne | 10 hS | Ohne die wird nichts nass. |
+| Gartenschlauch | 80 hS | Ein Guss versorgt 4 Töpfe. |
+| Bewässerungsanlage | 70 hS | Gießt einen Topf selbst, +5 % Ertrag. |
+| Dünger-Dosierer | 90 hS | Düngt an der Anlage selbst, +5 % Ertrag. |
+| Pumpe mit Zeitschaltuhr | 2.200 hS | Gießt 16 Töpfe im Raum, ganz ohne Anlagen. Gibt’s mit der Werkstatt. |
+| Vollautomat mit Sensoren | 30.000 hS | Gießt und düngt 40 Töpfe. Nimmt den besten Dünger aus dem Lager. Gibt’s mit der Halle. |
 
-## Töpfe, Gestelle und Möbel
+## Zelt und Rig
 
 | Ding | Preis | Wofür |
 | --- | --- | --- |
-| Kübel | 6 hS | Eine Pflanze |
-| Stofftopf | 25 hS | Eine Pflanze, +5 % Ertrag |
-| Growzelt 1 × 1 m | 180 hS | 4 Töpfe unter einer kleinen Lampe, +1 Licht |
-| Rig 2 × 1 m | 350 hS | Gestell für 8 Töpfe und große Lampen |
-| Regal | 45 hS | Mehr Lagerplatz |
-| Düngersack | 3 hS | Von hier nimmst du den Dünger |
-| Profischere | 90 hS | Buds fallen leichter |
+| Growzelt 1 × 1 m | 180 hS | 4 Töpfe und eine kleine Lampe rein, +1 Licht. |
+| Rig 2 × 1 m | 350 hS | Gestell für 8 Töpfe und große Lampen. |
+
+## Veredeln
+
+| Ding | Preis | Wofür |
+| --- | --- | --- |
+| Giftkuchl | 350 hS | Hier mischst du Verrücktes unter die lose Ernte. Gibt neue Sorten und bessere Preise. |
+
+## Töpfe und Möbel
+
+| Ding | Preis | Wofür |
+| --- | --- | --- |
+| Kübel | 6 hS | Für eine Pflanze. |
+| Stofftopf | 25 hS | Für eine Pflanze, +5 % Ertrag. |
+| Regal | 45 hS | Mehr Lagerplatz. |
+| Labortisch | 60 hS | Kreuzt Pflanzen der Stufen 1 bis 2. |
+| Verkaufstheke | 600 hS | Hier verkauft Jacqueline. |
+| Fließband | 5.000 hS | Erntet alles Reife auf einmal. Patrick wird damit flinker. Gibt’s mit der Halle. |
+| Profi-Labortisch | 2.500 hS | Kreuzt Pflanzen der Stufen 1 bis 5, also alle. Gibt’s mit dem Altbau. |
+| Packtisch mit Vakuumierer | 10 hS | Hier schweißt du die Ernte ein. Ohne Päckchen kein Verkauf. |
+| Vakuumfolie (Rolle) | 2 hS | 25 Beutel. Je Päckchen einer. |
+| Packautomat | 9.000 hS | Ernte und Folie rein, den Rest macht er selbst. Gibt’s mit der Werkstatt. |
+| Großer Tresor | 2.500 hS | Für 10 kg Weed und 100.000 Schwarzgeld. |
+| Düngersack | 3 hS | Von hier nimmst du den Dünger. |
+| Profischere | 90 hS | Buds fallen leichter. |
+
+Die Zutaten für die Giftkuchl stehen unter [[Veredeln]].
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/growzelt/zelt-und-rig.png" alt="Growzelt und Rig" width="640">
-
-## Verarbeiten, Verkaufen, Verstecken
-
-| Ding | Preis | Wofür |
-| --- | --- | --- |
-| Labortisch | 60 hS | Kreuzen, Ebene 1 und 2 |
-| Profi-Labortisch | 2.500 hS | Kreuzen, alle Ebenen, ab Altbau |
-| Giftkuchl | 350 hS | [[Veredeln]] |
-| Packtisch mit Vakuumierer | 10 hS | Vakuumieren |
-| Vakuumfolie (Rolle) | 2 hS | 25 Beutel |
-| Packautomat | 9.000 hS | Verpackt selbst, ab der Werkstatt |
-| Verkaufstheke | 600 hS | Für Jacqueline, ab der Werkstatt |
-| Fließband | 5.000 hS | Erntet alles Reife auf einmal, ab der Halle |
-| Großer Tresor | 2.500 hS | 10 kg Weed und 100.000 hS Schwarzgeld |
 
 Der kleine Tresor (1 kg und 10.000 hS) steht von Anfang an in der Wohnung. Das Skateboard gibt es nicht im Shop, sondern bei Rudi am Skatepark, siehe [[Stadt]].

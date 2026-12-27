@@ -61,6 +61,8 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - Computer im Stil der 90er
 - Selbst erzeugte Geräusche, Einstellungen für Ton, Steuerung und Grafik
 
+Wie alles funktioniert, steht im [Wiki](https://github.com/ochtii/Weed-grow-simulatorAPK/wiki).
+
 ## Screenshots
 
 Die Bilder stammen aus verschiedenen Entwicklungsständen. Alle weiteren liegen im Ordner [Screenshots](Screenshots/).
