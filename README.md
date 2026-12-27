@@ -2,4 +2,4 @@
 
 Fertige APKs.
 
-[Version 0.1.18 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.18.apk)
+[Version 0.1.19 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.19.apk)
