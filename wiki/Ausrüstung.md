@@ -44,7 +44,7 @@ Aktivkohlefilter wirken nur mit einem Rohrlüfter im selben Raum.
 
 | Ding | Preis | Wofür |
 | --- | --- | --- |
-| Growzelt 1 × 1 m | 180 hS | 4 Töpfe und eine kleine Lampe rein, +1 Licht. |
+| Growzelt 1 × 1 m | 60 hS | 4 Töpfe und eine kleine Lampe rein, +1 Licht. |
 | Rig 2 × 1 m | 350 hS | Gestell für 8 Töpfe und große Lampen. |
 
 ## Veredeln
@@ -57,8 +57,8 @@ Aktivkohlefilter wirken nur mit einem Rohrlüfter im selben Raum.
 
 | Ding | Preis | Wofür |
 | --- | --- | --- |
-| Kübel | 6 hS | Für eine Pflanze. |
-| Stofftopf | 25 hS | Für eine Pflanze, +5 % Ertrag. |
+| Kübel | 6 hS | Für eine Pflanze. Drinnen nur in Zelt oder Rig. |
+| Stofftopf | 25 hS | Wie der Kübel, +5 % Ertrag. |
 | Regal | 45 hS | Mehr Lagerplatz. |
 | Labortisch | 60 hS | Kreuzt Pflanzen der Stufen 1 bis 2. |
 | Verkaufstheke | 600 hS | Hier verkauft Jacqueline. |

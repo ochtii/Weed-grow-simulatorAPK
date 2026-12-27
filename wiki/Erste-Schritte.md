@@ -13,7 +13,7 @@ Gespielt wird im Querformat. Der linke Daumen geht, der rechte schaut. Der groß
 Du startest mit 165 hS, einem leeren Zimmer und einem Regal. Ins Regal passen 12 verschiedene Waren, jede belegt einen Platz. Das Regalfenster zeigt, wie viele Plätze belegt sind.
 
 1. Am Computer oder im Gartencenter Wurzelwerk Gießkanne, Topf, Samen, eine Lampe, den Packtisch und Folie kaufen.
-2. Mit „Bauen“ alles aufstellen.
+2. Mit „Bauen“ alles aufstellen. Am Balkon steht ein Topf frei, drinnen nur in einem Growzelt (4 Töpfe) oder Rig (8 Töpfe).
 3. Samen in den Topf setzen und gießen.
 4. Warten, bis die Pflanze erntereif ist, dann die Buds mit der Schere abwischen.
 5. Am Packtisch vakuumieren. Lose Ernte lässt sich nicht verkaufen.
