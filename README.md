@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.56 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.56.apk)**
+**[Version 0.1.57 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.57.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -25,6 +25,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - 220 Sorten: 20 Basissorten, 190 Kreuzungen und 10 geheime Premiumsorten
 - Kreuzen am Labortisch, gesammelt wird im Sortenbuch
 - Jede Sorte sieht anders aus, manche haben besondere Eigenheiten
+- Veredeln in der Giftkuchl: verrückte Zutaten ergeben Zombie-, Nuklear- und Mutanten-Sorten
 
 ### Räume und Ausrüstung
 - Fünf Standorte: Wohnung mit Balkon, Kellerabteil, Altbauwohnung, Hinterhof-Werkstatt und Halle
