@@ -10,7 +10,7 @@ Gespielt wird im Querformat. Der linke Daumen geht, der rechte schaut. Der groß
 
 ## Die erste Ernte
 
-Du startest mit 165 hS, einem leeren Zimmer und einem Regal.
+Du startest mit 165 hS, einem leeren Zimmer und einem Regal. Ins Regal passen 12 verschiedene Waren, jede belegt einen Platz. Das Regalfenster zeigt, wie viele Plätze belegt sind.
 
 1. Am Computer oder im Gartencenter Wurzelwerk Gießkanne, Topf, Samen, eine Lampe, den Packtisch und Folie kaufen.
 2. Mit „Bauen“ alles aufstellen.
