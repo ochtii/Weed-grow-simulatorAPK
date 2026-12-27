@@ -1,5 +1,73 @@
 # Weed Grow Imperium
 
-Fertige APKs.
+Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener Schmäh. Vom Balkon in Favoriten bis zur Halle in Simmering: anbauen, ernten, verpacken, verkaufen, Sorten kreuzen und dabei Finanzamt, Polizei und die Nachbarin bei Laune halten.
 
-[Version 0.1.54 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.54.apk)
+> Ab 18. Das Spiel läuft in einem erfundenen Wien, in dem Anbau mit Lizenz legal ist. Alle Figuren sind erwachsen, alle Werte sind Spielwerte und keine Anbauanleitung.
+
+## Herunterladen
+
+**[Version 0.1.54 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.54.apk)**
+
+- Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
+- APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
+- Danach aktualisiert sich das Spiel selbst. Vorher musst du ihm einmal erlauben, Apps zu installieren.
+- Frühere Versionen liegen im Ordner [alte-versionen](alte-versionen/).
+
+## Funktionen
+
+### Anbauen und Ernten
+- Alles im Raum mit eigenen Händen: Töpfe aufstellen, einpflanzen, gießen, düngen
+- Wasser, Dünger, Licht, Klima, Geruch und Strom bestimmen die Qualität
+- Geerntet wird, indem du die Buds mit der Schere von der Pflanze wischst
+- Wetter, Tag und Nacht, Schlafen; bei geschlossener App wächst alles mit halbem Tempo weiter
+
+### Sorten
+- 220 Sorten: 20 Basissorten, 190 Kreuzungen und 10 geheime Premiumsorten
+- Kreuzen am Labortisch, gesammelt wird im Sortenbuch
+- Jede Sorte sieht anders aus, manche haben besondere Eigenheiten
+
+### Räume und Ausrüstung
+- Fünf Standorte: Wohnung mit Balkon, Kellerabteil, Altbauwohnung, Hinterhof-Werkstatt und Halle
+- Möbel und Geräte frei auf einem Raster aufstellen
+- Lampen, Lüfter, Geruchsfilter an der Decke, Growzelt und Rig
+- Bewässerung, Dosierer, Vollautomat, Fließband und Packautomat
+
+### Verkaufen
+- Kunden läuten an der Tür, du handelst um den Preis oder bietest Ersatzsorten an
+- Eigene Preise je Sorte, Großkunden für große Mengen
+- Verpacken in Vakuumbeutel von 1 g bis 1 kg
+- Straßenverkauf im Grätzl, Vorsicht vor Zivis
+- Läufer, die gegen Anteil für dich verkaufen
+
+### Personal
+- Arbeiter zum Gießen, Ernten, Nachpflanzen, Kreuzen, Einkaufen, Verpacken, Verkaufen und Warten der Technik
+- Für jeden eigene Vorgaben
+
+### Die Stadt
+- Ein frei begehbares Wiener Grätzl mit Donaukanal, Park, Skatepark, Minikarte und Stadtplan
+- Skateboard mit Rucksack
+- Gartencenter zum sofort Einkaufen, Webshop mit Lieferung am nächsten Tag
+
+### Geld und Ärger
+- Schwarzgeld und sauberes Geld, Geldwäsche beim Wirt, im Waschsalon, Handyshop und Hotel
+- Bank mit Sparbuch und Kredit, monatliche Fixkosten
+- Finanzamt mit Betriebsprüfung, Polizei mit Streife und Razzia, Tresore zum Verstecken
+- Nachbarin, Magistrat, Lärm, Schädlinge und die Grünkapital AG
+
+### Bedienung
+- Linker Daumen geht, rechter Daumen schaut
+- Computer im Stil der 90er
+- Selbst erzeugte Geräusche, Einstellungen für Ton, Steuerung und Grafik
+
+## Screenshots
+
+Die Bilder stammen aus verschiedenen Entwicklungsständen. Alle weiteren liegen im Ordner [Screenshots](Screenshots/).
+
+| | |
+| --- | --- |
+| ![Zimmer mit Pflanzen](Screenshots/3d/hd-im-raum.png) | ![Sorten](Screenshots/3d/pflanzen-sorten.png) |
+| ![Grätzl](Screenshots/stadt/stadt-0.1.26.png) | ![Skateboard](Screenshots/skateboard/fahrt.png) |
+| ![Ernte und Kreuzen](Screenshots/ernte-kreuzen/vorschau.png) | ![Kunden an der Tür](Screenshots/tuer/liste.png) |
+| ![Halle](Screenshots/halle/halle-80-toepfe.png) | ![Growzelt und Rig](Screenshots/growzelt/zelt-und-rig.png) |
+| ![Computer](Screenshots/finanzamt/desktop-steuerberater.png) | ![Polizei](Screenshots/polizei/streife.png) |
+| ![Tresor](Screenshots/tresor/fenster.png) | ![Altbau](Screenshots/altbau/altbau-leer.png) |
