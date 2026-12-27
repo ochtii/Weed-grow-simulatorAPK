@@ -10,11 +10,11 @@ Kunden läuten, wenn Ware im Haus ist. Bis zu 3 warten gleichzeitig, jeder rund 
 
 ## Angebot und Preise
 
-Am Computer legst du fest, welche Sorten du anbietest und was ein Gramm kostet. Mehr als 30 % über dem Richtpreis gilt als Wucher: Die Sorte wird seltener verlangt.
+Am Computer legst du fest, welche Sorten du anbietest und was ein Gramm kostet. Mehr als 30 % über dem Richtpreis gilt als Wucher: Die Sorte wird seltener verlangt. Auf der Straße, am Handy, an der Theke und bei den Läufern zahlt keiner mehr als diese Grenze.
 
 ## Handy
 
-Kunden schreiben aufs Handy (Knopf neben dem Zahnrad). Du wählst einen Treffpunkt und eine Uhrzeit oder sagst ab. Geliefert wird aus der Tasche, genau die bestellte Menge, zum Listenpreis plus 15 % mal Ortszuschlag.
+Kunden schreiben aufs Handy (Knopf neben dem Zahnrad). Du wählst einen Treffpunkt und eine Uhrzeit oder sagst ab (nach dem Ausmachen gilt das als Versetzen). Geliefert wird aus der Tasche, genau die bestellte Menge, zum Listenpreis plus 15 % mal Ortszuschlag.
 
 | Treffpunkt | Zuschlag |
 | --- | --- |
