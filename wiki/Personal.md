@@ -1,0 +1,21 @@
+Arbeiter stellst du am Computer ein. Der Lohn gilt je angefangenem Spieltag und wird mit den Fixkosten abgebucht. Jeder hat im Programm „Arbeiter“ einen eigenen Reiter mit Vorgaben.
+
+| Name | Lohn je Tag | Ab | Aufgabe |
+| --- | --- | --- | --- |
+| **Basti** | 6 hS | Start | Gießt und düngt. Ohne Anlage von Hand, den Dosierer füllt er nach. |
+| **Patrick** | 8 hS | Start | Erntet alles Reife und setzt nach. |
+| **Laborant** | 12 hS | Start | Kreuzt am Labortisch, aber nur die Paare, die du ihm aufträgst. |
+| **Vicky** | 5 hS | Start | Kauft Samen und Dünger nach und sagt, was angebaut wird. |
+| **Jacqueline** | 9 hS | Werkstatt | Verkauft an der Theke, was auf der Angebotsliste steht. Bringt 15 % mehr, vergrault aber jeden zehnten Kunden. |
+| **Ferdl** | 10 hS | Werkstatt | Gießt perfekt, nie zu viel und nie zu spät im Topf. Kommt aber nie vor Mittag. |
+| **Ing. Navratil** | 15 hS | Werkstatt | Wartet die Technik: drückt die Sicherung wieder rein, schmiert das Fließband und tauscht Filter, bevor sie aus sind (die Filter zahlst du). Kritisiert deine Verkabelung. |
+| **Dragan** | 8 hS | Start | Verpackt die Ernte am Packtisch und sperrt sie in den Tresor. |
+
+<img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/werkstatt/werkstatt-leute.png" alt="Personal in der Werkstatt" width="640">
+
+## Gut zu wissen
+
+- Wenn jemandem Material fehlt, steht es auf seiner Liste. „Erledigen“ kauft alles auf einmal.
+- Vicky kann die Einkäufe für die anderen übernehmen.
+- Der Laborant braucht einen Labortisch, Dragan einen Packtisch und Folie.
+- Bei geschlossener App arbeiten sie höchstens 7 Spieltage weiter.
