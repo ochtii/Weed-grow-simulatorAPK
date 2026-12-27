@@ -20,6 +20,8 @@ Das Finanzamt führt eine **Akte**. Sie wächst, wenn du in deinen Geschäften V
 
 ## Nachbarn und Behörden
 
+Ein Ereignis, das du einen Spieltag liegen lässt, gilt als verpasst.
+
 - **Nachbarin** (Altbau): beschwert sich über den Geruch. Kuchen hilft.
 - **Magistrat** (Altbau): prüft Lizenz, Geruch und Elektrik.
 - **Nachbar Wotruba** (Werkstatt): poltert bei lauten Lüftern. Leise Rohrlüfter lösen das.

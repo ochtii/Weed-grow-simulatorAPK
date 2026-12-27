@@ -23,4 +23,4 @@ Balkonkraut ist zum Anfangen ideal. Es verzeiht Fehler und wird auch am Balkon g
 
 ## Zeit
 
-Ein Spieltag dauert 6 Minuten, ein Spielmonat 7 Tage. Bei geschlossener App wächst alles mit halbem Tempo weiter, reife Pflanzen warten auf dich. Von 18 bis 6 Uhr kannst du schlafen gehen.
+Ein Spieltag dauert 6 Minuten, ein Spielmonat 7 Tage. Bei geschlossener App wächst alles mit halbem Tempo weiter, reife Pflanzen warten auf dich, und nach längerer Pause siehst du, was sich getan hat. Von 18 bis 6 Uhr kannst du schlafen gehen.
