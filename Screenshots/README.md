@@ -134,4 +134,8 @@ Alle Bilder aus der Entwicklung, auch aus früheren Versionen.
 
 ## Zimmer
 
+![balkon](raum/balkon.png)
+![fenster](raum/fenster.png)
+![halle](raum/halle.png)
 ![raum-0.1.12](raum/raum-0.1.12.png)
+![wohnung](raum/wohnung.png)
