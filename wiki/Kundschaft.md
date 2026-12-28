@@ -18,10 +18,10 @@
 | **Wirtin Gerti** | 50–150 g | Altbau |
 | **Festl-Franzi** | 200–500 g | Werkstatt |
 | **Der Baron vom Naschmarkt** | 1.000–3.000 g | Halle |
-| **Taxler Rudi** | 3–8 g | Rang 1 |
-| **Friseurin Moni** | 6–14 g | Rang 2 |
-| **Nachtschwester Kathi** | 10–24 g | Rang 3 |
-| **Der Primar** | 15–40 g | Rang 4 |
+| **Taxler Rudi** | 3–8 g | Stufe 1 |
+| **Friseurin Moni** | 6–14 g | Stufe 3 |
+| **Nachtschwester Kathi** | 10–24 g | Stufe 5 |
+| **Der Primar** | 15–40 g | Stufe 7 |
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/3d/kunden.png" alt="Kunden" width="640">
 
@@ -31,14 +31,21 @@ Jedes Geschäft bringt Vertrauen, gute Ware mehr. Verpasste und weggeschickte Ku
 
 ## Ruf
 
-Verkäufe und Gratisproben bringen Ruf. Je Rang zahlt die Kundschaft 2 % mehr.
+Verkäufe und Gratisproben bringen Ruf, und mit dem Ruf steigt deine Stufe. Jede Stufe schaltet Neues frei, von Samen und Geräten über Personal bis zu den Räumen. Höhere Stufen bringen auch mehr Geld von der Kundschaft und eine größere Tasche. Was einmal frei ist, bleibt frei. Was es ab wann gibt, steht im Spiel am Computer unter „Kundschaft“.
 
-| Rang | Ab Ruf | Mehr Platz in der Tasche |
-| --- | --- | --- |
-| Niemand | 0 | – |
-| Im Haus bekannt | 40 | – |
-| Grätzl-Tipp | 150 | +50 g |
-| Bezirksgröße | 400 | +50 g |
-| Wiener Legende | 1.000 | +100 g |
+| Stufe | Name | Ab Ruf | Mehr Geld | Mehr Platz in der Tasche |
+| --- | --- | --- | --- | --- |
+| 1 | Grünschnabel | 0 | – | – |
+| 2 | Balkongärtner | 12 | – | – |
+| 3 | Im Haus bekannt | 40 | +2 % | – |
+| 4 | Kellerkind | 80 | +2 % | – |
+| 5 | Grätzl-Tipp | 150 | +4 % | +50 g |
+| 6 | Hinterhof-Hawara | 250 | +5 % | +50 g |
+| 7 | Bezirksgröße | 400 | +6 % | +50 g |
+| 8 | Gürtel-Gärtner | 600 | +6 % | +50 g |
+| 9 | Großkopferter | 850 | +7 % | +50 g |
+| 10 | Wiener Legende | 1.000 | +8 % | +100 g |
+| 11 | Donaukaiser | 1.500 | +9 % | +100 g |
+| 12 | Herr Kommerzialrat | 2.200 | +10 % | +150 g |
 
 Eine **Gratisprobe** (1 g) gibst du an der Tür oder auf der Straße her. Sie bringt Vertrauen und lockt manchmal neue Kundschaft an.
