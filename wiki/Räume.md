@@ -10,6 +10,14 @@ Gekauft werden die Häuser direkt in der [[Stadt]], mit sauberem Geld. Alte Stan
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/altbau/altbau-im-spiel.png" alt="Altbauwohnung" width="640">
 
+## Fenster und Balkon
+
+Vom Balkon schaust du auf den Hauptplatz, so wie er in der [[Stadt]] wirklich aussieht. Das Fenster daneben ist aus Glas: Durch die Scheibe siehst du Balkon, Pflanzen und Grätzl, bei Regen rinnen Tropfen herunter. Auch in den anderen Häusern zeigen die Fenster Himmel und Dächer zur richtigen Uhrzeit.
+
+<img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/raum/fenster.png" alt="Fenster und Balkontür daheim" width="640">
+
+<img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/raum/balkon.png" alt="Blick vom Balkon" width="640">
+
 ## Einrichten
 
 In jedem Haus steht am Anfang nur ein Computer. Mit „Bauen“ stellst du Sachen frei auf ein Raster: Grün passt, Rot nicht. Alles lässt sich umstellen und drehen. Lampen hängen von der Decke, Rohrlüfter und Aktivkohlefilter auch.

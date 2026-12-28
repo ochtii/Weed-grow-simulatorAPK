@@ -2,7 +2,7 @@ Durch die Wohnungstür gehst du hinaus ins Grätzl: ein Platz mit Brunnen und W�
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/stadt/platz-tag.png" alt="Grätzl" width="640">
 
-Die Stadt folgt Uhrzeit und Wetter: In der Früh und am Abend wird das Licht warm, nachts brennen Laternen und manche Fenster, bei Regen glänzt das Pflaster. Die Tauben am Brunnen fliegen auf, wenn du ihnen zu nahe kommst. Ruckelt es am Handy, macht das Spiel Gras und Auflösung in der Stadt von selbst sparsamer.
+Die Stadt folgt Uhrzeit und Wetter: In der Früh und am Abend wird das Licht warm, nachts brennen Laternen und manche Fenster, bei Regen glänzt das Pflaster. Die Tauben am Brunnen fliegen auf, wenn du ihnen zu nahe kommst. Ruckelt es am Handy, macht das Spiel Gras und Auflösung von selbst sparsamer, auch in den Räumen.
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/stadt/platz-nacht.png" alt="Grätzl bei Nacht" width="640">
 
