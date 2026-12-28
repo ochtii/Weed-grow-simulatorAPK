@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.66 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.66.apk)**
+**[Version 0.1.67 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.67.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -51,6 +51,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ### Die Stadt
 - Ein frei begehbares Wiener Grätzl mit Donaukanal, Park, Skatepark, Minikarte und Stadtplan
+- PBR-Texturen, ziehende Wolken, Schatten, Regen, nachts Laternenlicht und Sterne, dazu Gras und Bäume, die im Wind wiegen
 - Skateboard und Rucksack (10 Plätze mehr im Inventar, mehr in der Tasche)
 - Was du nicht mehr brauchst, verkaufst du um den halben Einkaufspreis zurück
 - Gartencenter zum sofort Einkaufen, Webshop mit Lieferung am nächsten Tag
@@ -75,7 +76,7 @@ Die Bilder stammen aus verschiedenen Entwicklungsständen. Alle weiteren liegen 
 | | |
 | --- | --- |
 | ![Zimmer mit Pflanzen](Screenshots/3d/hd-im-raum.png) | ![Sorten](Screenshots/3d/pflanzen-sorten.png) |
-| ![Grätzl](Screenshots/stadt/stadt-0.1.26.png) | ![Skateboard](Screenshots/skateboard/fahrt.png) |
+| ![Grätzl](Screenshots/stadt/platz-tag.png) | ![Skateboard](Screenshots/skateboard/fahrt.png) |
 | ![Ernte und Kreuzen](Screenshots/ernte-kreuzen/vorschau.png) | ![Kunden an der Tür](Screenshots/tuer/liste.png) |
 | ![Halle](Screenshots/halle/halle-80-toepfe.png) | ![Growzelt und Rig](Screenshots/growzelt/zelt-und-rig.png) |
 | ![Computer](Screenshots/finanzamt/desktop-steuerberater.png) | ![Polizei](Screenshots/polizei/streife.png) |

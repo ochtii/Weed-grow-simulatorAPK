@@ -1,6 +1,10 @@
 Durch die Wohnungstür gehst du hinaus ins Grätzl: ein Platz mit Brunnen und Würstelstand, vier Gassen, Stadtpark, Skatepark, Basketballplatz, Donaukanal und dahinter der Wienerwald.
 
-<img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/stadt/stadt-0.1.26.png" alt="Grätzl" width="640">
+<img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/stadt/platz-tag.png" alt="Grätzl" width="640">
+
+Die Stadt folgt Uhrzeit und Wetter: In der Früh und am Abend wird das Licht warm, nachts brennen Laternen und manche Fenster, bei Regen glänzt das Pflaster. Die Tauben am Brunnen fliegen auf, wenn du ihnen zu nahe kommst. Ruckelt es am Handy, macht das Spiel Gras und Auflösung in der Stadt von selbst sparsamer.
+
+<img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/stadt/platz-nacht.png" alt="Grätzl bei Nacht" width="640">
 
 ## Was es wo gibt
 
