@@ -38,4 +38,4 @@ Das Riesenrad braucht zwei Pflanzplätze.
 
 ## Sortenbuch
 
-Das Sortenbuch ist ein Programm am Computer. Unentdeckte Sorten sind schwarze Umrisse. Was es mit den Premiumsorten auf sich hat, musst du selbst herausfinden. Manchmal verrät dir ein Kunde nach dem Kauf ein Rezept.
+Das Sortenbuch ist ein Programm am Computer. Jede der 220 Sorten hat ihr eigenes Bild, unentdeckte sind schwarze Umrisse. Was es mit den Premiumsorten auf sich hat, musst du selbst herausfinden. Manchmal verrät dir ein Kunde nach dem Kauf ein Rezept.
