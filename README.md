@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.63 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.63.apk)**
+**[Version 0.1.64 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.64.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -47,7 +47,8 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ### Die Stadt
 - Ein frei begehbares Wiener Grätzl mit Donaukanal, Park, Skatepark, Minikarte und Stadtplan
-- Skateboard mit Rucksack
+- Skateboard und Rucksack (10 Plätze mehr im Inventar, mehr in der Tasche)
+- Was du nicht mehr brauchst, verkaufst du um den halben Einkaufspreis zurück
 - Gartencenter zum sofort Einkaufen, Webshop mit Lieferung am nächsten Tag
 
 ### Geld und Ärger

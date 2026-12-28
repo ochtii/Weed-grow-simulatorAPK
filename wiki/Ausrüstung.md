@@ -2,6 +2,8 @@ Einkaufen kannst du auf zwei Wegen:
 
 - **Gartencenter Wurzelwerk** in der Stadt: sofort im Inventar. Mit Schwarzgeld kostet es 20 % mehr.
 - **Webshop** am Computer: Lieferung am nächsten Spieltag, bezahlt vom Sparbuch oder mit Schwarzgeld (+20 %). Liegt der Warenwert eines Tages unter 1.000 hS, kostet die Lieferung 100 hS.
+- **Zurückverkaufen:** Im Webshop und im Gartencenter nimmt der Reiter „Verkaufen“ Gekauftes um 50 % vom Einkaufspreis zurück, bar als Schwarzgeld. Geschenktes nimmt keiner. Aufgestelltes vorher im Bau-Modus einpacken.
+- **Rucksack** (80 hS): 10 Plätze mehr im Inventar und 500 g statt 200 g in der Tasche.
 
 ## Licht
 
@@ -39,6 +41,12 @@ Aktivkohlefilter wirken nur mit einem Rohrlüfter im selben Raum.
 | Dünger-Dosierer | 90 hS | Düngt an der Anlage selbst, +5 % Ertrag. |
 | Pumpe mit Zeitschaltuhr | 2.200 hS | Gießt 16 Töpfe im Raum, ganz ohne Anlagen. Gibt’s mit der Werkstatt. |
 | Vollautomat mit Sensoren | 30.000 hS | Gießt und düngt 40 Töpfe. Nimmt den besten Dünger aus dem Lager. Gibt’s mit der Halle. |
+
+## Unterwegs
+
+| Ding | Preis | Wofür |
+| --- | --- | --- |
+| Rucksack | 80 hS | 10 Plätze mehr im Inventar und 300 g mehr in der Tasche. |
 
 ## Zelt und Rig
 
