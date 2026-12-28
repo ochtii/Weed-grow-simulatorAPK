@@ -100,6 +100,11 @@ Alle Bilder aus der Entwicklung, auch aus früheren Versionen.
 
 ## Stadt
 
+![Platz bei Tag](stadt/platz-tag.png)
+![Platz bei Nacht](stadt/platz-nacht.png)
+![Platz im Regen](stadt/platz-regen.png)
+![Park](stadt/park.png)
+![Donaukanal](stadt/kanal.png)
 ![karte](stadt/karte.png)
 ![stadt-0.1.26](stadt/stadt-0.1.26.png)
 ![stadt-gross](stadt/stadt-gross.png)
