@@ -1,4 +1,4 @@
-Arbeiter stellst du am Computer ein. Der Lohn gilt je angefangenem Spieltag und wird mit den Fixkosten abgebucht. Jeder hat im Programm „Arbeiter“ einen eigenen Reiter mit Vorgaben.
+Jeder Raum hat sein eigenes Team. Freigeschaltete Arbeiter stellst du am Computer des jeweiligen Raums ein. Laboraufträge und Vorgaben gelten pro Team, entdeckte Kreuzungen kommen ins gemeinsame Sortenbuch. Der Lohn gilt je angefangenem Spieltag und wird mit den Fixkosten abgebucht. Jeder hat im Programm „Arbeiter“ einen eigenen Reiter mit Vorgaben.
 
 | Name | Lohn je Tag | Ab | Aufgabe |
 | --- | --- | --- | --- |

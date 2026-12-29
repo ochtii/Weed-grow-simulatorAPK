@@ -26,7 +26,7 @@ In jedem Haus steht am Anfang nur ein Computer. Mit „Bauen“ stellst du Sache
 
 ## Strom, Wärme und Geruch
 
-Jeder Raum hat eine Sicherung. Ziehen Lampen und Lüfter zu viel, fliegt sie, und es bleibt finster, bis du etwas abgesteckt und sie am Kasten wieder reingedrückt hast. Ein Blick auf den Kasten zeigt Strom, Wärme und Geruch.
+Jeder Raum hat eine Sicherung. Ziehen Lampen und Lüfter zu viel, fliegt sie, und es bleibt finster, bis du etwas abgesteckt und sie am Kasten wieder reingedrückt hast. Ein Blick auf den Kasten zeigt Strom, Wärme und Geruch. Am Computer kannst du unter „Elektriker“ die Leitung dieses Raums ausbauen. Du siehst vorab den Preis und die neue Kapazität. Jeder weitere Ausbau kostet mehr.
 
 Jede Pflanze ab der Blüte riecht (am Balkon nicht). Ab 70 Geruch beschwert sich die Nachbarin, ab 100 straft der Magistrat (150 hS).
 
