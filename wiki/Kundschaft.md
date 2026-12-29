@@ -6,6 +6,10 @@
 | DJ Gudrun | bestellt große Mengen und zahlt gut |
 | Magister Hawlicek | nimmt nur Qualität ab 120 % |
 | Der Feilscher | drückt jeden Preis, bringt aber neue Kundschaft |
+| Frau Erna | nimmt kleine Mengen und probiert gerne Ersatz |
+| Radlbote Cem | hat wenig Zeit |
+| Flipper-Niki | feilscht gern und bleibt meist bei ihrer Sorte |
+| Hausmeister Hannes | wartet länger und achtet auf den Preis |
 
 ## Alle Kunden
 
@@ -22,6 +26,10 @@
 | **Friseurin Moni** | 6–14 g | Stufe 3 |
 | **Nachtschwester Kathi** | 10–24 g | Stufe 5 |
 | **Der Primar** | 15–40 g | Stufe 7 |
+| **Frau Erna** | 2–5 g | Start |
+| **Radlbote Cem** | 3–7 g | Start |
+| **Flipper-Niki** | 4–11 g | Start |
+| **Hausmeister Hannes** | 5–9 g | Start |
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/3d/kunden.png" alt="Kunden" width="640">
 

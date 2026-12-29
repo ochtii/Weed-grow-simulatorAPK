@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.73 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.73.apk)**
+**[Version 0.1.74 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.74.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -36,10 +36,11 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - Möbel und Geräte frei auf einem Raster aufstellen
 - PBR-Texturen und Tageslicht in allen Räumen; vom Balkon und durchs Fenster daheim siehst du das echte Grätzl, mit Wetter und Tageszeit
 - Lampen, Lüfter, Geruchsfilter an der Decke, Growzelt und Rig
-- Bewässerung, Dosierer, Vollautomat, Fließband und Packautomat
+- Bewässerung und Dosierer im Baumodus direkt am Topf anschließen. Vollautomat, Fließband und Packautomat.
+- Kleine Tresore in allen Räumen. Betten gibt es in beiden Shops, mit Artikelsuche und Warengruppenfilter.
 
 ### Verkaufen
-- Kunden läuten an der Tür, du handelst um den Preis oder bietest Ersatzsorten an
+- Bis zu fünf Kunden warten gleichzeitig vor der Tür. Du handelst um den Preis oder bietest Ersatzsorten an.
 - Eigene Preise je Sorte, Großkunden für große Mengen
 - Verpacken in Vakuumbeutel von 1 g bis 1 kg
 - Straßenverkauf im Grätzl, Vorsicht vor Zivis

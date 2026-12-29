@@ -61,13 +61,20 @@ Aktivkohlefilter wirken nur mit einem Rohrlüfter im selben Raum.
 | --- | --- | --- |
 | Giftkuchl | 350 hS | Hier mischst du Verrücktes unter die lose Ernte. Gibt neue Sorten und bessere Preise. |
 
-## Töpfe und Möbel
+## Töpfe und Einrichtung
 
 | Ding | Preis | Wofür |
 | --- | --- | --- |
 | Kübel | 6 hS | Für eine Pflanze. Drinnen nur in Zelt oder Rig. |
 | Stofftopf | 25 hS | Wie der Kübel, +5 % Ertrag. |
+| Bett | gratis | Damit kannst du auch an diesem Standort bis zum Morgen schlafen. |
 | Regal | 45 hS | Mehr Lagerplatz. |
+| Großer Tresor | 2.500 hS | Für 10 kg Weed und 100.000 Schwarzgeld. |
+
+## Labor und Verkauf
+
+| Ding | Preis | Wofür |
+| --- | --- | --- |
 | Labortisch | 60 hS | Kreuzt Pflanzen der Stufen 1 bis 2. |
 | Verkaufstheke | 600 hS | Hier verkauft Jacqueline. |
 | Fließband | 5.000 hS | Erntet alles Reife auf einmal. Patrick wird damit flinker. Gibt’s mit der Halle. |
@@ -75,7 +82,6 @@ Aktivkohlefilter wirken nur mit einem Rohrlüfter im selben Raum.
 | Packtisch mit Vakuumierer | 10 hS | Hier schweißt du die Ernte ein. Ohne Päckchen kein Verkauf. |
 | Vakuumfolie (Rolle) | 2 hS | 25 Beutel. Je Päckchen einer. |
 | Packautomat | 9.000 hS | Ernte und Folie rein, den Rest macht er selbst. Gibt’s mit der Werkstatt. |
-| Großer Tresor | 2.500 hS | Für 10 kg Weed und 100.000 Schwarzgeld. |
 | Düngersack | 3 hS | Von hier nimmst du den Dünger. |
 | Profischere | 90 hS | Buds fallen leichter. |
 
@@ -83,4 +89,4 @@ Die Zutaten für die Giftkuchl stehen unter [[Veredeln]].
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/growzelt/zelt-und-rig.png" alt="Growzelt und Rig" width="640">
 
-Der kleine Tresor (1 kg und 10.000 hS) steht von Anfang an in der Wohnung. Das Skateboard gibt es nicht im Shop, sondern bei Rudi am Skatepark, siehe [[Stadt]].
+Ein kleiner Tresor (1 kg und 10.000 hS) steht in jedem Standort. Alle Tresore teilen Inhalt und Kapazität. Betten gibt es in beiden Shops und man stellt sie im Baumodus auf. Das Skateboard gibt es nicht im Shop, sondern bei Rudi am Skatepark, siehe [[Stadt]].
