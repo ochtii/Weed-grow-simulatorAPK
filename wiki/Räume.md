@@ -1,10 +1,12 @@
-| Stufe | Standort | Preis | Pflanzplätze | Miete je Monat | Neu | Vorsicht |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Balkon in Favoriten, mit Zimmer** | Start | 8 | 60 hS | Computer, Bett, Wohnungstür | Wetter |
-| 2 | **Kellerabteil** | 600 hS | 8 | 120 hS | Kunstlicht | Kein Tageslicht, schwache Sicherung |
-| 3 | **Altbauwohnung** | 8.000 hS | 16 | 400 hS | Drei Zimmer, Profi-Labortisch | Geruch im Stiegenhaus |
-| 4 | **Hinterhof-Werkstatt** | 40.000 hS | 32 | 1.200 hS | Verkaufstheke, mehr Personal | Lärm, Strombedarf |
-| 5 | **Halle in Simmering** | 200.000 hS | 80 | 4.000 hS | Fließband, viel Platz | Wartung, Konkurrenz |
+| Stufe | Standort | Preis | Miete je Monat | Neu | Vorsicht |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Balkon in Favoriten, mit Zimmer** | Start | 60 hS | Computer, Bett, Wohnungstür | Wetter |
+| 2 | **Kellerabteil** | 600 hS | 120 hS | Kunstlicht | Kein Tageslicht, schwache Sicherung |
+| 3 | **Altbauwohnung** | 8.000 hS | 400 hS | Drei Zimmer, Profi-Labortisch | Geruch im Stiegenhaus |
+| 4 | **Hinterhof-Werkstatt** | 40.000 hS | 1.200 hS | Verkaufstheke, mehr Personal | Lärm, Strombedarf |
+| 5 | **Halle in Simmering** | 200.000 hS | 4.000 hS | Fließband, viel Platz | Wartung, Konkurrenz |
+
+Wie viele Töpfe hineinpassen, bestimmt die freie Stellfläche im Bauraster.
 
 Gekauft werden die Häuser direkt in der [[Stadt]], mit sauberem Geld. Alte Standorte bleiben dir und laufen weiter.
 

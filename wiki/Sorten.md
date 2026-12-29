@@ -27,14 +27,14 @@ Welche Samen der Shop führt, hängt von deinem besten Standort ab (Stufe). Ertr
 | **Zwiderwurzn** | 3 | 5 | 20 g | 14 hS | 90 hS | Jeder Pflegefehler zählt doppelt |
 | **Donauwalzer Blau** | 4 | 5 | 20 g | 20 hS | 150 hS | Leuchtet im Dunkeln blau |
 | **Naschmarkt Mango** | 4 | 5 | 22 g | 20 hS | 180 hS | Zieht Schädlinge an |
-| **Riesenrad** | 4 | 6 | 44 g | 20 hS | 300 hS | Belegt zwei Pflanzplätze |
+| **Riesenrad** | 4 | 6 | 44 g | 20 hS | 300 hS | Breiter Wuchs |
 | **Ballkönigin** | 4 | 6 | 18 g | 34 hS | 260 hS | Verlangt perfektes Klima |
 | **Polarlicht** | 5 | 6 | 26 g | 30 hS | 400 hS | Mag es kalt, schimmert grün |
 | **Steffl Supreme** | 5 | 7 | 28 g | 36 hS | 550 hS | Wächst als Turm |
 | **Kaiserschmarrn** | 5 | 7 | 32 g | 38 hS | 650 hS | Ertrag schwankt um ±30 % |
 | **Goldenes Wienerherz** | 5 | 8 | 30 g | 42 hS | 1.000 hS | Goldene Blüten |
 
-Das Riesenrad braucht zwei Pflanzplätze.
+Das Riesenrad wächst besonders breit.
 
 ## Sortenbuch
 
