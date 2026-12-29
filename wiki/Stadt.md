@@ -22,6 +22,6 @@ Links oben siehst du die Minikarte. Ein Tipp öffnet den Stadtplan, dort setzt d
 
 ## Skateboard
 
-Das Brett kostet 250 hS (bar). Du bist gut dreimal so schnell wie zu Fuß, und Rudi gibt dir einen Rucksack dazu (falls du noch keinen hast).
+Das Brett kostet 250 hS (bar). Vorne anschieben, seitlich lenken, zurück bremsen. Auf festem Boden rollt es am besten. Der Blick lässt sich beim Ausrollen frei bewegen. Rudi gibt dir einen Rucksack dazu, falls du noch keinen hast.
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/skateboard/fahrt.png" alt="Skateboard" width="640">

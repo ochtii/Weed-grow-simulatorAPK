@@ -17,5 +17,5 @@ Jeder Raum hat sein eigenes Team. Freigeschaltete Arbeiter stellst du am Compute
 
 - Wenn jemandem Material fehlt, steht es auf seiner Liste. „Erledigen“ kauft alles auf einmal.
 - Vicky kann die Einkäufe für die anderen übernehmen.
-- Der Laborant braucht einen Labortisch, Dragan einen Packtisch und Folie.
+- Der Laborant braucht einen Labortisch, Dragan einen Packtisch und Folie. Beim Arbeiten am Growzelt stehen sie vor der Öffnung und beugen die Knie.
 - Bei geschlossener App arbeiten sie höchstens 7 Spieltage weiter.
