@@ -6,7 +6,7 @@ Anbauen ist erlaubt, ohne Gewerbeschein verkaufen nicht. Verkäufe, starker Geru
 - Dann warnt dich der Wirt.
 - Bei hohem Verdacht kommt eine Razzia. Sie nimmt einen Teil der Blüten und vom Schwarzgeld, nie Pflanzen, Räume oder Möbel.
 
-**Schutz:** Am Computer unter „Grätzlfunk“ gibt es einen Anwalt und einen doppelten Boden. Was im Tresor liegt, findet die Polizei nicht.
+**Schutz:** Am Computer unter „Grätzlfunk“ gibt es einen Anwalt und einen doppelten Boden. Mit „Schmiergeld“ kaufst du einmal je Spieltag bis zu 30 Verdachtspunkte ab. Jeder Punkt kostet 60 hS Schwarzgeld. Was im Tresor liegt, findet die Polizei nicht.
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/polizei/streife.png" alt="Streife" width="640">
 

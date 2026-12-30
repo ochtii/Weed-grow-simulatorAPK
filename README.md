@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.80 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.80.apk)**
+**[Version 0.1.81 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.81.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -67,7 +67,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 ### Geld und Ärger
 - Schwarzgeld und sauberes Geld, Geldwäsche beim Wirt, im Waschsalon, Handyshop und Hotel
 - Bank mit Sparbuch und Kredit, monatliche Fixkosten
-- Finanzamt mit Betriebsprüfung, Polizei mit Streife und Razzia, Tresore zum Verstecken
+- Finanzamt mit Betriebsprüfung, Polizei mit Streife und Razzia, Schmiergeld im Grätzlfunk, Tresore zum Verstecken
 - Nachbarin, Magistrat, Lärm, Schädlinge und die Grünkapital AG
 
 ### Bedienung
