@@ -22,7 +22,7 @@ Vom Balkon schaust du auf den Hauptplatz, so wie er in der [[Stadt]] wirklich au
 
 ## Einrichten
 
-In jedem Haus steht am Anfang nur ein Computer. Mit „Bauen“ stellst du Sachen frei auf ein Raster: Grün passt, Rot nicht. Alles lässt sich umstellen und drehen. Lampen hängen von der Decke, Rohrlüfter und Aktivkohlefilter auch. Das Kellerabteil hat zwei Lüftungsstränge. Eine Lampe im Rig lässt sich im Baumodus direkt anvisieren und abbauen.
+In jedem Haus steht am Anfang nur ein Computer. Mit „Bauen“ stellst du Sachen frei auf ein Raster: Grün passt, Rot nicht. Alles lässt sich umstellen und drehen. Lampen hängen von der Decke, Rohrlüfter und Aktivkohlefilter auch. Das Kellerabteil hat zwei Lüftungsstränge. Eine Lampe im Rig lässt sich im Baumodus direkt anvisieren und abbauen. Tischventilatoren kannst du im Zelt oder Rig über einen Topf hängen und genauso wieder abbauen. Montiert kühlen sie doppelt so stark wie am Boden.
 
 ## Strom, Wärme und Geruch
 
