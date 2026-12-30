@@ -56,11 +56,17 @@ Aktivkohlefilter an der Decke brauchen einen laufenden Rohrlüfter am selben Str
 | Growzelt 1 × 1 m | 60 hS | 4 Töpfe und eine kleine Lampe rein, +1 Licht. |
 | Rig 2 × 1 m | 350 hS | Gestell für 8 Töpfe und große Lampen. |
 
-## Veredeln
+## Giftküche
 
 | Ding | Preis | Wofür |
 | --- | --- | --- |
-| Giftkuchl | 350 hS | Hier mischst du Verrücktes unter die lose Ernte. Gibt neue Sorten und bessere Preise. |
+| Giftküche | 350 hS | Hier braust du Speed, Keta und Meth und veredelst Weed. |
+| Aspirin | 15 hS | Rohstoff für Speed. |
+| Phosphorsäure | 23 hS | Rohstoff für Speed. |
+| Pferdesperma-Extrakt | 35 hS | Rohstoff für Keta. |
+| Flugzeugbenzin | 30 hS | Rohstoff für Keta. |
+| Batteriesäure | 45 hS | Rohstoff für Meth. |
+| Epinephrin | 55 hS | Rohstoff für Meth. |
 
 ## Töpfe und Einrichtung
 

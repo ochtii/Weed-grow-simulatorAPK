@@ -55,5 +55,13 @@ Verkäufe und Gratisproben bringen Ruf, und mit dem Ruf steigt deine Stufe. Jede
 | 10 | Wiener Legende | 1.000 | +8 % | +100 g |
 | 11 | Donaukaiser | 1.500 | +9 % | +100 g |
 | 12 | Herr Kommerzialrat | 2.200 | +10 % | +150 g |
+| 13 | Kellermeister | 2.450 | +10 % | +150 g |
+| 14 | Hoflieferant | 2.750 | +10 % | +150 g |
+| 15 | Nachtgeschäft | 3.050 | +10 % | +150 g |
+| 16 | Grätzlgröße | 3.400 | +10 % | +150 g |
+| 17 | Stadtbekannt | 3.750 | +10 % | +150 g |
+| 18 | Wiener Hausnummer | 4.150 | +10 % | +150 g |
+| 19 | Alte Schule | 4.550 | +10 % | +150 g |
+| 20 | Imperium | 5.000 | +10 % | +150 g |
 
 Eine **Gratisprobe** (1 g) gibst du an der Tür oder auf der Straße her. Sie bringt Vertrauen und lockt manchmal neue Kundschaft an.

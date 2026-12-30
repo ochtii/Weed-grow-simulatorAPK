@@ -6,6 +6,8 @@ Eine Portion ist ein Gramm. Verkauft wird nur verpackte Ware: Am Packtisch kommt
 
 Schon am Anfang können acht verschiedene Kunden läuten, wenn Ware im Haus ist. Sie kommen an den Standort, an dem du gerade bist. Im Keller fragen reguläre Kunden nach deutlich größeren Mengen. Wirtin Gerti kauft dort bereits 50–150 g. Wenn möglich passt der Wunsch zu den Packungsgrößen im Vorrat. Bis zu 5 warten gleichzeitig, jeder rund 90 Sekunden. Mit „−“ und „+“ stellst du deine Forderung ein. Zu frech kostet Geduld. Hast du die Wunschsorte nicht, kannst du eine andere anbieten.
 
+Verkäufe an der Tür und an der Theke verwenden bei Bedarf auch verpackte Ware aus dem Tresor. Unterwegs verkaufst du aus der Tasche. Am Tresor oder bei Dragan stellst du die Verkaufsreserve je Sorte und Packerlgröße ein. Nach einem Verkauf wird sie aus dem verfügbaren Tresorbestand aufgefüllt.
+
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/tuer/liste.png" alt="Kunden an der Tür" width="640">
 
 ## Angebot und Preise
