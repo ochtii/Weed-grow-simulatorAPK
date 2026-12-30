@@ -17,5 +17,6 @@ Jeder Raum hat sein eigenes Team. Freigeschaltete Arbeiter stellst du am Compute
 
 - Wenn jemandem Material fehlt, steht es auf seiner Liste. „Erledigen“ kauft alles auf einmal.
 - Vicky kann die Einkäufe für die anderen übernehmen.
+- Dragans Packungsmix stellst du je Standort ein. Die Zahlen sind Stückanteile: 3 bei 5 g und 1 bei 10 g ergibt langfristig drei 5er je 10er. Größen mit 0 bleiben aus. Die Verkaufsreserve hat Vorrang. Passt keine gewählte Größe, bleibt der Rest lose.
 - Der Laborant braucht einen Labortisch, Dragan einen Packtisch und Folie. Beim Arbeiten am Growzelt stehen sie vor der Öffnung und beugen die Knie.
 - Bei geschlossener App arbeiten sie höchstens 7 Spieltage weiter.

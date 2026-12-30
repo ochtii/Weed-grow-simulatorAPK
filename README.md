@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.84 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.84.apk)**
+**[Version 0.1.85 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.85.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -15,6 +15,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Funktionen
 
+- Dragans Packungsmix ist je Standort und Packungsgröße nach Stückanteilen einstellbar.
 - Verkaufsreserve je Sorte und Packerlgröße bei Dragan oder direkt am Tresor. Verkäufe daheim berücksichtigen auch verpackte Tresorware.
 - Grätzl-PC 95 mit gruppiertem Startmenü, Hochfahr- und Abschaltanimation und eigenen Retro-Klängen.
 
