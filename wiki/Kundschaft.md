@@ -19,7 +19,7 @@
 | **DJ Gudrun** | 8–18 g | Start |
 | **Magister Hawlicek** | 3–8 g | Start |
 | **Der Feilscher** | 4–10 g | Start |
-| **Wirtin Gerti** | 50–150 g | Altbau |
+| **Wirtin Gerti** | 50–150 g | Start |
 | **Festl-Franzi** | 200–500 g | Werkstatt |
 | **Der Baron vom Naschmarkt** | 1.000–3.000 g | Halle |
 | **Taxler Rudi** | 3–8 g | Stufe 1 |

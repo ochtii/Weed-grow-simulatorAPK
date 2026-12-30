@@ -30,7 +30,7 @@ Einkaufen kannst du auf zwei Wegen:
 | Aktivkohlefilter klein | 180 hS | −40 % | 15 Tage |
 | Aktivkohlefilter groß | 700 hS | −70 % | 25 Tage |
 
-Aktivkohlefilter wirken nur mit einem Rohrlüfter im selben Raum.
+Aktivkohlefilter an der Decke brauchen einen laufenden Rohrlüfter am selben Strang. Jeder wirksame Filter senkt den Restgeruch weiter.
 
 ## Gießen und Düngen
 
