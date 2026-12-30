@@ -1,9 +1,9 @@
 {
- "versionCode": 78,
- "versionName": "0.1.78",
- "apk": "https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.78.apk",
- "sha256": "af39244dab795b9058fbece054b23d4d5959b65c0021993f61cc09f90b3ce0f2",
- "sizeBytes": 79947247,
+ "versionCode": 79,
+ "versionName": "0.1.79",
+ "apk": "https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.79.apk",
+ "sha256": "bd99245bdcd4edc387cf24de35e772797eac019febc1ad638b6c78636568fea9",
+ "sizeBytes": 79950327,
  "signerSha256": "39a9f04da362ce2665c06d1b2dd2fd500a59ce664bcc9a4c5977ecb2f8fd2561",
- "publishedAt": "2026-12-30T10:33:43Z"
+ "publishedAt": "2026-12-30T19:04:57Z"
 }

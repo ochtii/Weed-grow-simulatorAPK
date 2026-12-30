@@ -4,7 +4,7 @@ Eine Portion ist ein Gramm. Verkauft wird nur verpackte Ware: Am Packtisch kommt
 
 ## An der Tür
 
-Schon am Anfang können acht verschiedene Kunden läuten, wenn Ware im Haus ist. Bis zu 5 warten gleichzeitig, jeder rund 90 Sekunden. Mit „−“ und „+“ stellst du deine Forderung ein. Zu frech kostet Geduld. Hast du die Wunschsorte nicht, kannst du eine andere anbieten.
+Schon am Anfang können acht verschiedene Kunden läuten, wenn Ware im Haus ist. Sie kommen an den Standort, an dem du gerade bist. Ab dem Keller fragen reguläre Kunden nach größeren Mengen. Bis zu 5 warten gleichzeitig, jeder rund 90 Sekunden. Mit „−“ und „+“ stellst du deine Forderung ein. Zu frech kostet Geduld. Hast du die Wunschsorte nicht, kannst du eine andere anbieten.
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/tuer/liste.png" alt="Kunden an der Tür" width="640">
 

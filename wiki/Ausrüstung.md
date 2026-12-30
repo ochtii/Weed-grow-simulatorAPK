@@ -1,7 +1,7 @@
 Einkaufen kannst du auf zwei Wegen:
 
 - **Gartencenter Wurzelwerk** in der Stadt: sofort im Inventar. Mit Schwarzgeld kostet es 20 % mehr.
-- **Webshop** am Computer: Lieferung am nächsten Spieltag, bezahlt vom Sparbuch oder mit Schwarzgeld (+20 %). Liegt der Warenwert eines Tages unter 1.000 hS, kostet die Lieferung 100 hS.
+- **Webshop** am Computer: Lieferung am nächsten Spieltag, bezahlt vom Sparbuch oder mit Schwarzgeld (+20 %). Das Paket kommt an deinen Bestellort. Liegt der Warenwert dort an einem Tag unter 1.000 hS, kostet die Lieferung 100 hS.
 - **Zurückverkaufen:** Im Webshop und im Gartencenter nimmt der Reiter „Verkaufen“ Gekauftes um 50 % vom Einkaufspreis zurück, bar als Schwarzgeld. Geschenktes nimmt keiner. Aufgestelltes vorher im Bau-Modus einpacken.
 - **Rucksack** (80 hS): 10 Plätze mehr im Inventar und 500 g statt 200 g in der Tasche.
 
