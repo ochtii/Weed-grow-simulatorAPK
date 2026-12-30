@@ -13,6 +13,7 @@ Einkaufen kannst du auf zwei Wegen:
 | Energiesparlampe | 120 hS | 2 | 3 | 1 | 2 hS |
 | Natriumdampflampe 250 W | 400 hS | 4 | 5 | 4 | 8 hS |
 | LED-Panel Einsteiger | 1.800 hS | 4 | 6 | 1 | 4 hS |
+| Profi-LED-Panel | 10.500 hS | 8 | 9 | 2 | 7 hS |
 
 ## Lüften und Geruch
 
@@ -89,4 +90,4 @@ Die Zutaten für die Giftkuchl stehen unter [[Veredeln]].
 
 <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/growzelt/zelt-und-rig.png" alt="Growzelt und Rig" width="640">
 
-Ein kleiner Tresor (1 kg und 10.000 hS) steht in jedem Standort. Alle Tresore teilen Inhalt und Kapazität. Betten gibt es in beiden Shops und man stellt sie im Baumodus auf. Das Skateboard gibt es nicht im Shop, sondern bei Rudi am Skatepark, siehe [[Stadt]].
+Ein kleiner Tresor (1 kg und 10.000 hS) steht in jedem Standort. In den weiteren Räumen steht er in einer Ecke oder an der Wand. Alle Tresore teilen Inhalt und Kapazität. Betten gibt es in beiden Shops und man stellt sie im Baumodus auf. Das Skateboard gibt es nicht im Shop, sondern bei Rudi am Skatepark, siehe [[Stadt]].
