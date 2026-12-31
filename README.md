@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.94 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.94.apk)**
+**[Version 0.1.95 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.95.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -28,8 +28,8 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - Beim Einstieg rechnet der Abwesenheitsbericht längere Pausen in größeren Abschnitten nach.
 ### Lokaler Koop
 
-- Der Gastgeber schaltet **Open for guests** ein und teilt die Lobby im gemeinsamen WLAN oder erstellt einen lokalen Android-Hotspot. Bei einem Hotspot kann der Gast den WLAN-QR-Code scannen.
-- **Join Game** startet die automatische Lobby-Suche im verbundenen Netz. Über **Manuelle Moduswahl** lässt sich nach WLAN oder Host-Hotspot filtern.
+- Der Gastgeber schaltet **Open for guests** ein und wählt Wi-Fi Direct, gemeinsames WLAN oder einen lokalen Android-Hotspot. Bei einem Hotspot kann der Gast den WLAN-QR-Code scannen.
+- **Join Game** sucht zuerst über Wi-Fi Direct und danach auch im verbundenen WLAN. Über **Manuelle Moduswahl** kannst du den Modus direkt auswählen.
 - Beim ersten Beitritt den Code auf beiden Geräten vergleichen und den Gast beim Gastgeber freigeben.
 - Jede Person hat ihr eigenes Inventar und Bargeld. Wenn der Gast offline geht, übernimmt sein Kleiderschrank das Inventar.
 
