@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.88 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.88.apk)**
+**[Version 0.1.89 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.89.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -79,8 +79,8 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - Nachbarin, Magistrat, Lärm, Schädlinge und die Grünkapital AG
 
 ### Bedienung
-- Linker Daumen geht, rechter Daumen schaut
-- Versionshinweise nach einem Update, einschließlich übersprungener Versionen
+- Querformat mit zwei Daumen oder Einhandmodus im Hochformat. Das Daumenfeld lässt sich für links spiegeln.
+- Versionshinweise nach einem Update, einschließlich übersprungener Versionen. Das komplette enthaltene Archiv findest du neben dem Update-Knopf.
 - Computer im Stil der 90er
 - Selbst erzeugte Geräusche, Einstellungen für Ton, Steuerung und Grafik
 
