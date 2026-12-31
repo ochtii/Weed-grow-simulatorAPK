@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131711">
+  <meta name="description" content="Weed Grow Imperium ist ein 3D-Aufbauspiel für Android. Hol dir die APK direkt aus dem offiziellen Repo.">
+  <title>Weed Grow Imperium – Android-Download</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #131711;
+      color: #f5f3e7;
+      --muted: #bec4b5;
+      --accent: #d3ef8a;
+      --line: #3a4434;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    header, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      flex-wrap: wrap;
+      padding-block: 22px;
+      font-size: .88rem;
+    }
+    header { border-bottom: 1px solid var(--line); }
+    header strong { letter-spacing: .04em; }
+    header a, footer a { color: var(--muted); text-underline-offset: .22em; }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: clamp(24px, 5vw, 72px);
+      align-items: center;
+      padding-block: clamp(32px, 8vw, 105px);
+    }
+
+    .platform {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Arial Black", system-ui, sans-serif;
+      font-weight: 900;
+      font-size: clamp(2.6rem, 6.4vw, 6.15rem);
+      line-height: .96;
+      letter-spacing: -.075em;
+    }
+    h1 span { display: block; color: var(--accent); }
+    .intro { max-width: 39ch; margin: 23px 0 26px; color: var(--muted); line-height: 1.6; }
+
+    .download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 54px;
+      padding: 12px 24px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #171d0c;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .download:hover { background: #e4fbae; }
+    .download .arrow { font-size: 1.3em; line-height: 1; }
+
+    dl {
+      display: grid;
+      grid-template-columns: max-content minmax(0, 1fr);
+      gap: 7px 17px;
+      margin: 19px 0 0;
+      font-size: .88rem;
+    }
+    dt { color: var(--muted); }
+    dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+    figure { position: relative; margin: 0; }
+    figure img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #232e20;
+    }
+    figcaption { margin-top: 9px; color: var(--muted); font-size: .83rem; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); line-height: 1.5; }
+
+    @media (max-width: 740px) {
+      main { grid-template-columns: 1fr; }
+      h1 { font-size: clamp(2.6rem, 11vw, 5rem); }
+      figure img { aspect-ratio: 16 / 9; }
+    }
+    @media (max-width: 380px) {
+      .wrap { width: calc(100% - 32px); }
+      .download { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <strong>Weed Grow Imperium</strong>
+      <a href="https://github.com/ochtii/Weed-grow-simulatorAPK/wiki">Spiel-Wiki</a>
+    </header>
+
+    <main>
+      <section aria-labelledby="spiel">
+        <p class="platform">3D-Aufbauspiel für Android</p>
+        <h1 id="spiel">Weed Grow <span>Imperium</span></h1>
+        <p class="intro">Vom Balkon in Favoriten bis zur Halle in Simmering. Bau dir dein Imperium in einem fiktiven Wien auf, allein oder im lokalen Koop.</p>
+        <a class="download" id="download" href="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.95.apk">
+          <span class="arrow" aria-hidden="true">↓</span> APK herunterladen
+        </a>
+        <dl aria-live="polite">
+          <dt>App-Version</dt><dd id="version" data-version-code="95">0.1.95</dd>
+          <dt id="zeit-label">Veröffentlicht</dt><dd><time id="zeit" datetime="2026-12-31T05:53:05Z">31.12.2026, 06:53:05</time> <span>Wiener Zeit</span></dd>
+        </dl>
+      </section>
+
+      <figure>
+        <img src="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/Screenshots/stadt/platz-tag.png"
+             alt="Blick auf einen Platz im Wiener Grätzl aus dem Spiel">
+        <figcaption>Screenshot aus dem Spiel</figcaption>
+      </figure>
+    </main>
+
+    <footer>
+      <span>Android (64 Bit) · Ab 18</span>
+      <a href="https://github.com/ochtii/Weed-grow-simulatorAPK">APK-Repo auf GitHub</a>
+    </footer>
+  </div>
+
+  <script>
+    const repository = 'https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/';
+    const versionElement = document.querySelector('#version');
+    const timeElement = document.querySelector('#zeit');
+    const timeFormatter = new Intl.DateTimeFormat('de-AT', {
+      timeZone: 'Europe/Vienna',
+      dateStyle: 'medium',
+      timeStyle: 'medium',
+    });
+
+    async function updateDownload() {
+      const response = await fetch(repository + 'version.json', { cache: 'no-cache' });
+      if (!response.ok) return;
+
+      const release = await response.json();
+      const timestamp = release.builtAt ?? release.publishedAt;
+      const date = new Date(timestamp);
+      const apk = new URL(release.apk, repository);
+      if (!Number.isInteger(release.versionCode)
+          || release.versionCode < Number(versionElement.dataset.versionCode)
+          || !/^\d+\.\d+\.\d+$/.test(release.versionName)
+          || typeof timestamp !== 'string'
+          || !Number.isFinite(date.getTime())
+          || !apk.href.startsWith(repository)
+          || !apk.pathname.endsWith('.apk')) return;
+
+      document.querySelector('#download').href = apk.href;
+      versionElement.textContent = release.versionName;
+      document.querySelector('#zeit-label').textContent = release.builtAt ? 'Erstellt' : 'Veröffentlicht';
+      timeElement.dateTime = date.toISOString();
+      timeElement.textContent = timeFormatter.format(date);
+    }
+
+    // Bei einem Netzfehler bleibt der im HTML hinterlegte Download benutzbar.
+    updateDownload().catch(() => {});
+  </script>
+</body>
+</html>
