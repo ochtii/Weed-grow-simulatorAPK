@@ -103,6 +103,57 @@
     figcaption { margin-top: 9px; color: var(--muted); font-size: .83rem; }
     footer { border-top: 1px solid var(--line); color: var(--muted); line-height: 1.5; }
 
+    body:has(.age-gate:not([hidden])) { overflow: hidden; }
+
+    .age-locked {
+      filter: blur(18px) brightness(.46);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .age-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 10;
+      display: grid;
+      place-items: safe center;
+      overflow: auto;
+      padding: 20px;
+      background: rgb(12 15 11 / .45);
+    }
+    .age-gate[hidden] { display: none; }
+
+    .age-panel {
+      width: min(100%, 520px);
+      padding: clamp(24px, 6vw, 52px);
+      border: 2px solid #ff744f;
+      border-radius: 16px;
+      background: #191712;
+      box-shadow: 0 24px 80px #080907;
+      text-align: center;
+    }
+    .age-rating {
+      margin: 0 0 16px;
+      color: #ff744f;
+      font-size: clamp(5rem, 19vw, 9rem);
+      font-weight: 950;
+      letter-spacing: -.08em;
+      line-height: .9;
+    }
+    .age-panel h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 2rem); }
+    .age-panel p:not(.age-rating) { margin: 12px 0 24px; color: var(--muted); line-height: 1.5; }
+    .age-confirm {
+      width: 100%;
+      border: 0;
+      background: #ff744f;
+      color: #191712;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 850;
+    }
+    .age-confirm:hover { background: #ff9a7f; }
+    .age-confirm:focus-visible { outline: 3px solid #f5f3e7; outline-offset: 4px; }
+
     @media (max-width: 740px) {
       main { grid-template-columns: 1fr; }
       h1 { font-size: clamp(2.6rem, 11vw, 5rem); }
@@ -115,7 +166,17 @@
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <section class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" aria-describedby="age-description">
+    <div class="age-panel">
+      <p class="age-rating" aria-hidden="true">18+</p>
+      <h2 id="age-title">Ab 18 Jahren</h2>
+      <p id="age-description">Bitte bestätige dein Alter, um zur Spielseite und zum APK-Download zu gelangen.</p>
+      <button class="download age-confirm" id="age-confirm" type="button" autofocus>Ich bin mindestens 18</button>
+      <noscript><p>Für die Altersbestätigung muss JavaScript aktiviert sein.</p></noscript>
+    </div>
+  </section>
+
+  <div class="wrap age-locked" id="page-content" inert aria-hidden="true">
     <header>
       <strong>Weed Grow Imperium</strong>
       <a href="https://github.com/ochtii/Weed-grow-simulatorAPK/wiki">Spiel-Wiki</a>
@@ -181,8 +242,44 @@
       timeElement.textContent = timeFormatter.format(date);
     }
 
-    // Bei einem Netzfehler bleibt der im HTML hinterlegte Download benutzbar.
-    updateDownload().catch(() => {});
+    const gate = document.querySelector('#age-gate');
+    const pageContent = document.querySelector('#page-content');
+    const confirmAge = document.querySelector('#age-confirm');
+    const ageSessionKey = 'weed-grow-imperium-age-confirmed';
+
+    function unlockPage() {
+      pageContent.inert = false;
+      pageContent.removeAttribute('aria-hidden');
+      pageContent.classList.remove('age-locked');
+      gate.hidden = true;
+
+      // Bei einem Netzfehler bleibt der im HTML hinterlegte Download benutzbar.
+      updateDownload().catch(() => {});
+    }
+
+    confirmAge.addEventListener('click', () => {
+      try {
+        sessionStorage.setItem(ageSessionKey, 'yes');
+      } catch {
+        // Die Bestätigung gilt auch ohne Browserspeicher für diese Seite.
+      }
+      unlockPage();
+      document.querySelector('#download').focus();
+    });
+
+    gate.addEventListener('keydown', event => {
+      if (event.key !== 'Tab') return;
+      event.preventDefault();
+      confirmAge.focus();
+    });
+
+    let ageConfirmed = false;
+    try {
+      ageConfirmed = sessionStorage.getItem(ageSessionKey) === 'yes';
+    } catch {
+      // Bei gesperrtem Browserspeicher bleibt die Schranke aktiv.
+    }
+    if (ageConfirmed) unlockPage();
   </script>
 </body>
 </html>
