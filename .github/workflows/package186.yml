@@ -18,6 +18,7 @@ jobs:
           sparse-checkout-cone-mode: false
       - run: |
           python3 join.py
+          test "$(git hash-object WeedGrowImperium-0.1.186-test.apk)" = 4824192c0b2ade6e2fe72bec4953dd94c51ef292
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add --sparse WeedGrowImperium-0.1.186-test.apk
