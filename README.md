@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.86 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.86.apk)**
+**[Version 0.1.87 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.87.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -40,7 +40,8 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - 220 Sorten: 20 Basissorten, 190 Kreuzungen und 10 geheime Premiumsorten
 - Kreuzen am Labortisch, gesammelt wird im Sortenbuch
 - Jede Sorte hat ihre eigenen Bilder vom Keimling bis zur Ernte, manche haben besondere Eigenheiten
-- Giftküche: Weed veredeln oder ab Level 10 Speed, ab 15 Keta und ab 20 Meth brauen
+- Eigenes Speed-Labor ab Level 10 mit animierter Bedienung, Timing und Fehlchargen
+- Giftküche: Weed veredeln, ab Level 15 Keta und ab Level 20 Meth brauen
 
 ### Räume und Ausrüstung
 - Fünf Standorte: Wohnung mit Balkon, Kellerabteil, Altbauwohnung, Hinterhof-Werkstatt und Halle
