@@ -1,0 +1,25 @@
+name: Signierte Test-APK 186 prüfen
+on:
+  push:
+    branches: [build/186]
+    paths: [update.bin, .github/workflows/package186.yml]
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /WeedGrowImperium-0.1.185-test.apk
+            /update.bin
+            /join.py
+          sparse-checkout-cone-mode: false
+      - run: |
+          python3 join.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse WeedGrowImperium-0.1.186-test.apk
+          git commit -m "Signierte APK 186 mit geprüfter SHA-256"
+          git push origin HEAD:refs/heads/build/186
