@@ -1,0 +1,29 @@
+name: Menüs und Figurenzoom 194 veröffentlichen
+on:
+  push:
+    branches: [publish-194]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            /WeedGrowImperium-0.1.193-test.apk
+            /delta
+            /version.json
+            /rebuild.py
+            /docs/index.html
+          sparse-checkout-cone-mode: false
+      - run: |
+          set -eu
+          test "$(git rev-parse HEAD^)" = "24d6c3a481b08ad487b6676ff9d2e006e6973640"
+          python3 rebuild.py
+          git switch --detach HEAD^
+          git restore --source="$GITHUB_SHA" --worktree -- version.json docs/index.html
+          git add --sparse version.json docs/index.html WeedGrowImperium-0.1.194-test.apk
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "0.1.194-test – Einheitliche Menüs und Zoom in der Figurenauswahl"
+          git push origin HEAD:main
