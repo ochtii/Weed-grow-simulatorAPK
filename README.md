@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.92 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.92.apk)**
+**[Version 0.1.93 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.93.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -26,6 +26,12 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - Mehr Lüftungsplätze im Keller. Aktive Filter wirken zusammen und Lampen lassen sich direkt im Rig abbauen. Tischventilatoren lassen sich im Rig und im Growzelt aufhängen und kühlen dort doppelt so stark.
 - Wiedereinstieg im letzten Raum oder aus der Stadt am nächsten eigenen Standort.
 - Beim Einstieg rechnet der Abwesenheitsbericht längere Pausen in größeren Abschnitten nach.
+### Lokaler Koop
+
+- Beide Geräte mit demselben WLAN oder Hotspot verbinden. Der Gastgeber schaltet **Open for guests** ein und lädt seinen Spielstand. Der Gast wählt **Join Game**.
+- Beim ersten Beitritt den Code auf beiden Geräten vergleichen und den Gast beim Gastgeber freigeben.
+- Jede Person hat ihr eigenes Inventar und Bargeld. Wenn der Gast offline geht, übernimmt sein Kleiderschrank das Inventar.
+
 ### Stufen
 - Tim führt durch den Einstieg, verschenkt Startgeld und erste Ausrüstung und erinnert auf Wunsch an Pflanzen und Kundschaft. Das lässt sich unter Einstellungen → Tim anpassen.
 - Beim Aufstieg zahlt Tim eine steigende Prämie aufs Sparbuch.
