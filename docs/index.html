@@ -90,6 +90,17 @@
     dt { color: var(--muted); }
     dd { margin: 0; font-variant-numeric: tabular-nums; }
 
+    .qr {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .qr img { border-radius: 8px; }
+    .qr p { flex: 1 1 120px; margin: 0; color: var(--muted); line-height: 1.5; font-size: .9rem; }
+    .qr strong { display: block; color: var(--accent); margin-bottom: 4px; }
+
     figure { position: relative; margin: 0; }
     figure img {
       display: block;
@@ -187,6 +198,10 @@
         <p class="platform">3D-Aufbauspiel für Android</p>
         <h1 id="spiel">Weed Grow <span>Imperium</span></h1>
         <p class="intro">Vom Balkon in Favoriten bis zur Halle in Simmering. Bau dir dein Imperium in einem fiktiven Wien auf, allein oder im lokalen Koop.</p>
+        <div class="qr">
+          <img src="seite.png" width="164" height="164" alt="QR-Code für https://ochtii.github.io/Weed-grow-simulatorAPK/">
+          <p><strong>Am Handy öffnen</strong>QR-Code mit der Handykamera scannen.</p>
+        </div>
         <a class="download" id="download" href="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.184-test.apk">
           <span class="arrow" aria-hidden="true">↓</span> APK herunterladen
         </a>
