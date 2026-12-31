@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.87 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.87.apk)**
+**[Version 0.1.88 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.88.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -40,7 +40,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - 220 Sorten: 20 Basissorten, 190 Kreuzungen und 10 geheime Premiumsorten
 - Kreuzen am Labortisch, gesammelt wird im Sortenbuch
 - Jede Sorte hat ihre eigenen Bilder vom Keimling bis zur Ernte, manche haben besondere Eigenheiten
-- Eigenes Speed-Labor ab Level 10 mit animierter Bedienung, Timing und Fehlchargen
+- Eigenes Speed-Labor ab Level 10 mit 3D-Nahaufnahme, animierten Requisiten, Timing und Fehlchargen
 - Giftküche: Weed veredeln, ab Level 15 Keta und ab Level 20 Meth brauen
 
 ### Räume und Ausrüstung
@@ -65,7 +65,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - Für jeden eigene Vorgaben. Arbeiter bleiben vor der Zeltöffnung und arbeiten mit beweglichen Knien und Ellenbogen.
 
 ### Die Stadt
-- Ein frei begehbares Wiener Grätzl mit Donaukanal, Park, Skatepark, Minikarte und Stadtplan. Passanten tragen unterschiedliche Kleidung und passen ihre Schritte dem Weg an. Arbeiter und Passanten haben überarbeitete Gesichter und Proportionen.
+- Ein frei begehbares Wiener Grätzl mit Donaukanal, Park, Skatepark, Handwerksviertel und einem verschiebbaren Stadtplan mit Zoom. Passanten tragen unterschiedliche Kleidung und passen ihre Schritte dem Weg an. Arbeiter und Passanten haben überarbeitete Gesichter und Proportionen.
 - PBR-Texturen, ziehende Wolken, Schatten, Regen, nachts Laternenlicht und Sterne, dazu Gras und Bäume, die im Wind wiegen
 - Color Grading drinnen und draußen: warm am Abend, kühl in der Nacht, blass bei Regen
 - Skateboard mit direkter Lenkung über den Stick und Ausrollen. Rucksack mit 10 zusätzlichen Inventarplätzen und mehr Platz in der Tasche.
@@ -80,6 +80,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ### Bedienung
 - Linker Daumen geht, rechter Daumen schaut
+- Versionshinweise nach einem Update, einschließlich übersprungener Versionen
 - Computer im Stil der 90er
 - Selbst erzeugte Geräusche, Einstellungen für Ton, Steuerung und Grafik
 

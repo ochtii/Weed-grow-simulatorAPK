@@ -1,6 +1,6 @@
 Einkaufen kannst du auf zwei Wegen:
 
-- **Speed-Labor** ab Level 10: im Shop kaufen, aufstellen und die Charge selbst mit dem grünen Zeitfenster abschließen. Keta (ab 15) und Meth (ab 20) bleiben in der Giftküche.
+- **Speed-Labor** ab Level 10: im Shop kaufen und aufstellen. Die 3D-Nahaufnahme zeigt das Eingießen, Einspannen und Abkühlen. Nimm das Glas beim grünen Zeitfenster vom Brenner. Keta (ab 15) und Meth (ab 20) bleiben in der Giftküche.
 - **Gartencenter Wurzelwerk** in der Stadt: sofort im Inventar. Mit Schwarzgeld kostet es 20 % mehr.
 - **Webshop** am Computer: Lieferung am nächsten Spieltag, bezahlt vom Sparbuch oder mit Schwarzgeld (+20 %). Das Paket kommt an deinen Bestellort. Liegt der Warenwert dort an einem Tag unter 1.000 hS, kostet die Lieferung 100 hS.
 - **Zurückverkaufen:** Im Webshop und im Gartencenter nimmt der Reiter „Verkaufen“ Gekauftes um 50 % vom Einkaufspreis zurück, bar als Schwarzgeld. Geschenktes nimmt keiner. Aufgestelltes vorher im Bau-Modus einpacken.

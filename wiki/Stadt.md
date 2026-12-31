@@ -18,7 +18,7 @@ Gekauft wird direkt an der Haustür.
 
 ## Karte
 
-Links oben siehst du die Minikarte. Ein Tipp öffnet den Stadtplan, dort setzt du eine Markierung und bekommst den Weg angezeigt.
+Links oben siehst du die Minikarte. Ein Tipp öffnet den Stadtplan. Zieh die Karte mit einem Finger und zoome mit zwei Fingern oder mit + und −. Ein Tipp auf die Karte setzt eine Markierung und zeigt dir den Weg. Mit „Übersicht“ siehst du wieder die ganze Stadt.
 
 ## Skateboard
 
