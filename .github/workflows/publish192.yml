@@ -1,0 +1,29 @@
+name: Multiplayer-Menü 192 veröffentlichen
+on:
+  push:
+    branches: [publish-192]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            /WeedGrowImperium-0.1.191-test.apk
+            /delta
+            /version.json
+            /rebuild.py
+            /docs/index.html
+          sparse-checkout-cone-mode: false
+      - run: |
+          set -eu
+          test "$(git rev-parse HEAD^)" = "8969d8815058a4ffdc9cc398cb5e3756d4b8a8fc"
+          python3 rebuild.py
+          git switch --detach HEAD^
+          git restore --source="$GITHUB_SHA" --worktree -- version.json docs/index.html
+          git add --sparse version.json docs/index.html WeedGrowImperium-0.1.192-test.apk
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "0.1.192-test – Neues Multiplayer-Menü mit klaren Listen und einheitlichen Symbolen"
+          git push origin HEAD:main
