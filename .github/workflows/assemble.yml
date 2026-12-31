@@ -1,0 +1,25 @@
+name: Assemble build 184
+on:
+  push:
+    branches: [assemble-apk-184]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - run: |
+          set -eu
+          apk=WeedGrowImperium-0.1.184-test.apk
+          cat part-* > "$apk"
+          echo "b7ffd02aeea6c7b125b6f89596e173c77816e53356696b9846c48975a4051bb1  $apk" | sha256sum -c -
+          git fetch --depth=1 origin main
+          git switch --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "8b7695ed3a39850e8606ddacc134cbd04badb263"
+          git mv WeedGrowImperium-0.1.98.apk alte-versionen/
+          git add "$apk"
+          git -c user.name=Codex -c user.email=codex@openai.com commit -m "Bereitstellen der geprüften APK 0.1.184-test"
+          git push origin HEAD:refs/heads/apk-184-ready
