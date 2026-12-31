@@ -1,0 +1,29 @@
+name: Spielstand-Synchronisierung 191 veröffentlichen
+on:
+  push:
+    branches: [publish-191]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            /WeedGrowImperium-0.1.190-test.apk
+            /delta
+            /version.json
+            /rebuild.py
+            /docs/index.html
+          sparse-checkout-cone-mode: false
+      - run: |
+          set -eu
+          test "$(git rev-parse HEAD^)" = "9d74ce1e69bf0ea8b0e598af8cdaa53d1af5965f"
+          python3 rebuild.py
+          git switch --detach HEAD^
+          git restore --source="$GITHUB_SHA" --worktree -- version.json docs/index.html
+          git add --sparse version.json docs/index.html WeedGrowImperium-0.1.191-test.apk
+          git -c user.name=github-actions -c user.email=41918282+github-actions[bot]@users.noreply.github.com commit -m "0.1.191-test – Automatische Sicherung und Synchronisierung nach Spielaktionen"
+          git push origin HEAD:main
