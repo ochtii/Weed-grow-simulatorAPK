@@ -2,7 +2,7 @@ name: Signierte Test-APK 185 prüfen
 on:
   push:
     branches: [build/185]
-    paths: [update.bin]
+    paths: [update.bin, .github/workflows/package185.yml]
 permissions:
   contents: write
 jobs:
@@ -20,6 +20,6 @@ jobs:
           python3 join.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add WeedGrowImperium-0.1.185-test.apk
+          git add --sparse WeedGrowImperium-0.1.185-test.apk
           git commit -m "Signierte APK 185 mit geprüfter SHA-256"
           git push origin HEAD:refs/heads/build/185
