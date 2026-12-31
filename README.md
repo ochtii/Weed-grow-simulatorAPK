@@ -6,7 +6,7 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 
 ## Herunterladen
 
-**[Version 0.1.85 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.85.apk)**
+**[Version 0.1.86 herunterladen](https://github.com/ochtii/Weed-grow-simulatorAPK/raw/main/WeedGrowImperium-0.1.86.apk)**
 
 - Für Android-Handys mit 64-Bit-Prozessor (arm64), gespielt wird im Querformat.
 - APK am Handy öffnen und die Installation aus dieser Quelle erlauben.
@@ -14,6 +14,9 @@ Ein 3D-Aufbauspiel für Android in Ego-Perspektive, im Comic-Look und mit Wiener
 - Frühere Versionen liegen im Ordner [alte-versionen](alte-versionen/).
 
 ## Funktionen
+
+- Vier kaufbare Betriebe im erweiterten Stadtviertel: Susis Nagelstudio, Mustis Barbershop, Selçuks Kebabstand und Tuis Baufirma. Jeder Betrieb bringt saubere Tageseinnahmen und nimmt Schwarzgeld in die Wäsche.
+- Susi und Tui verkaufen verpackte Ware im Hintergrund. Bissl, Normal und Vollgas ändern Menge und Risiko.
 
 - Dragans Packungsmix ist je Standort und Packungsgröße nach Stückanteilen einstellbar.
 - Verkaufsreserve je Sorte und Packerlgröße bei Dragan oder direkt am Tresor. Verkäufe daheim berücksichtigen auch verpackte Tresorware.
