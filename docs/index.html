@@ -202,12 +202,21 @@
           <img src="seite.png" width="164" height="164" alt="QR-Code für https://ochtii.github.io/Weed-grow-simulatorAPK/">
           <p><strong>Am Handy öffnen</strong>QR-Code mit der Handykamera scannen.</p>
         </div>
-        <a class="download" id="download" href="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.187-test.apk">
+        <p hidden id="lobby-info"></p>
+        <script>
+          const inviteMatch = /^#lobby-([A-Z0-9]{4})$/.exec(location.hash);
+          if (inviteMatch) {
+            const info = document.getElementById('lobby-info');
+            info.textContent = 'Lobby-Code ' + inviteMatch[1] + ' · Öffne nach der Installation den Einladungslink erneut oder gib den Code unter Multiplayer → Online ein.';
+            info.hidden = false;
+          }
+        </script>
+        <a class="download" id="download" href="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.188-test.apk">
           <span class="arrow" aria-hidden="true">↓</span> APK herunterladen
         </a>
         <dl aria-live="polite">
-          <dt>App-Version</dt><dd id="version" data-version-code="187">0.1.187-test</dd>
-          <dt id="zeit-label">Veröffentlicht</dt><dd><time id="zeit" datetime="2026-12-31T18:49:57Z">31.12.2026, 19:49:57</time> <span>Wiener Zeit</span></dd>
+          <dt>App-Version</dt><dd id="version" data-version-code="188">0.1.188-test</dd>
+          <dt id="zeit-label">Veröffentlicht</dt><dd><time id="zeit" datetime="2026-12-31T19:03:27Z">31.12.2026, 20:03:27</time> <span>Wiener Zeit</span></dd>
         </dl>
       </section>
 
