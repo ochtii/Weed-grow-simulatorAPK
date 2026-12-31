@@ -187,12 +187,12 @@
         <p class="platform">3D-Aufbauspiel für Android</p>
         <h1 id="spiel">Weed Grow <span>Imperium</span></h1>
         <p class="intro">Vom Balkon in Favoriten bis zur Halle in Simmering. Bau dir dein Imperium in einem fiktiven Wien auf, allein oder im lokalen Koop.</p>
-        <a class="download" id="download" href="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.98.apk">
+        <a class="download" id="download" href="https://raw.githubusercontent.com/ochtii/Weed-grow-simulatorAPK/main/WeedGrowImperium-0.1.184-test.apk">
           <span class="arrow" aria-hidden="true">↓</span> APK herunterladen
         </a>
         <dl aria-live="polite">
-          <dt>App-Version</dt><dd id="version" data-version-code="98">0.1.98</dd>
-          <dt id="zeit-label">Veröffentlicht</dt><dd><time id="zeit" datetime="2026-12-31T09:27:09Z">31.12.2026, 10:27:09</time> <span>Wiener Zeit</span></dd>
+          <dt>App-Version</dt><dd id="version" data-version-code="184">0.1.184-test</dd>
+          <dt id="zeit-label">Veröffentlicht</dt><dd><time id="zeit" datetime="2026-12-31T17:03:55Z">31.12.2026, 18:03:55</time> <span>Wiener Zeit</span></dd>
         </dl>
       </section>
 
@@ -229,7 +229,7 @@
       const apk = new URL(release.apk, repository);
       if (!Number.isInteger(release.versionCode)
           || release.versionCode < Number(versionElement.dataset.versionCode)
-          || !/^\d+\.\d+\.\d+$/.test(release.versionName)
+          || !/^\d+\.\d+\.\d+(?:-test)?$/.test(release.versionName)
           || typeof timestamp !== 'string'
           || !Number.isFinite(date.getTime())
           || !apk.href.startsWith(repository)
