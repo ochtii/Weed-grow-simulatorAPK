@@ -10,12 +10,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 3
       - run: |
           set -eu
-          test "$(git rev-parse HEAD^)" = "b8dcacc3b6f5a68b4fb41a5972701f4d4441a6ea"
+          test "$(git rev-parse HEAD^^)" = "b8dcacc3b6f5a68b4fb41a5972701f4d4441a6ea"
           python3 rebuild.py
-          git switch --detach HEAD^
+          git switch --detach HEAD^^
           git restore --source="$GITHUB_SHA" --worktree -- version.json
           git add version.json WeedGrowImperium-0.1.188-test.apk
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "0.1.188-test – Lobby-Einladungen, Teilen und App-Links"
