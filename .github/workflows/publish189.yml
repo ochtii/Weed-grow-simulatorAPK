@@ -1,0 +1,29 @@
+name: Comic-Menü 189 veröffentlichen
+on:
+  push:
+    branches: [publish-189]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            /WeedGrowImperium-0.1.188-test.apk
+            /delta
+            /version.json
+            /rebuild.py
+            /docs/index.html
+          sparse-checkout-cone-mode: false
+      - run: |
+          set -eu
+          test "$(git rev-parse HEAD^)" = "64255f82e047ae65eb4530b5f29c199c27989341"
+          python3 rebuild.py
+          git switch --detach HEAD^
+          git restore --source="$GITHUB_SHA" --worktree -- version.json docs/index.html
+          git add --sparse version.json docs/index.html WeedGrowImperium-0.1.189-test.apk
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "0.1.189-test – Comic-Menü und integrierte Navigation"
+          git push origin HEAD:main
